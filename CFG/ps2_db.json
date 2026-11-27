@@ -1,0 +1,28 @@
+{
+    "games": [
+        {
+            "id": "SLUS_202.10",
+            "clean_id": "SLUS20210",
+            "real_title": "18 Wheeler - American Pro Trucker",
+            "region": "NTSC-U",
+            "cfg_name": "SLUS_202.10.cfg",
+            "art_name": "SLUS_202.10_COV.jpg"
+        },
+        {
+            "id": "SLUS_211.16",
+            "clean_id": "SLUS21116",
+            "real_title": "187 - Ride or Die",
+            "region": "NTSC-U",
+            "cfg_name": "SLUS_211.16.cfg",
+            "art_name": "SLUS_211.16_COV.jpg"
+        },
+        {
+            "id": "SLUS_212.68",
+            "clean_id": "SLUS21268",
+            "real_title": "24 - The Game",
+            "region": "NTSC-U",
+            "cfg_name": "SLUS_212.68.cfg",
+            "art_name": "SLUS_212.68_COV.jpg"
+        }
+    ]
+}
